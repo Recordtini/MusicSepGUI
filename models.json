@@ -300,8 +300,8 @@
     "model_type": "mdx23c",
     "config_url": "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.10/config_mdx23c_similarity.yaml",
     "checkpoint_url": "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.10/model_mdx23c_ep_271_l1_freq_72.2383.ckpt",
-    "config_name": "config_musdb18_bs_mamba2.yaml",
-    "checkpoint_name": "model_bs_mamba2_ep_11_sdr_6.8723.ckpt"
+    "config_name": "config_mdx23c_similarity.yaml",
+    "checkpoint_name": "model_mdx23c_ep_271_l1_freq_72.2383.ckpt"
   },
     "BS Roformer (anvuew edition)": {
     "SORT": "De-Reverb",
@@ -594,8 +594,8 @@
     "BS-Roformer-Revive 1 (by unwa)": {
     "SORT": "Vocals",
     "model_type": "bs_roformer",
-    "config_url": "https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/bs_roformer_revive.ckpt",
-    "checkpoint_url": "https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/bs_roformer_revive3e.ckpt",
+    "config_url": "https://huggingface.co/RareSirMix/AIModelRehosting/resolve/main/unwarevive.yaml",
+    "checkpoint_url": "https://huggingface.co/pcunwa/BS-Roformer-Revive/resolve/main/bs_roformer_revive.ckpt",
     "config_name": "unwarevive.yaml",
     "checkpoint_name": "bs_roformer_revive.ckpt"
   },
@@ -629,7 +629,7 @@
     "config_url": "https://huggingface.co/RareSirMix/AIModelRehosting/resolve/main/MelBandRoformer4StemFTLarge.yaml",
     "checkpoint_url": "https://huggingface.co/SYH99999/MelBandRoformer4StemFTLarge/resolve/main/MelBandRoformer4StemFTLarge.ckpt",
     "config_name": "MelBandRoformer4StemFTLarge.yaml",
-    "checkpoint_name": "MelBandRoformerBigSYHFTV1.ckpt"
+    "checkpoint_name": "MelBandRoformer4StemFTLarge.ckpt"
   },
     "MelBand Roformer Aspiration Less Aggressive (by Sucial)": {
     "SORT": "Other",
@@ -726,5 +726,125 @@
     "checkpoint_url": "https://huggingface.co/becruily/mel-band-roformer-deux/resolve/main/becruily_deux.ckpt",
     "config_name": "config_deux_becruily.yaml",
     "checkpoint_name": "becruily_deux.ckpt"
+  },
+  "BS-Roformer Karaoke (by anvuew)": {
+    "SORT": "Karaoke",
+    "model_type": "bs_roformer",
+    "config_url": "https://huggingface.co/anvuew/karaoke_bs_roformer/resolve/main/karaoke_bs_roformer_anvuew.yaml",
+    "checkpoint_url": "https://huggingface.co/anvuew/karaoke_bs_roformer/resolve/main/karaoke_bs_roformer_anvuew.ckpt",
+    "config_name": "karaoke_bs_roformer_anvuew.yaml",
+    "checkpoint_name": "karaoke_bs_roformer_anvuew.ckpt"
+  },
+  "BS-Roformer Karaoke 3 Stem (by GiantAILab)": {
+    "SORT": "Karaoke",
+    "model_type": "bs_roformer",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/bs_roformer/bs_karaoke_3stem_giantailab_config.yaml",
+    "checkpoint_url": "https://huggingface.co/GiantAILab/YingMusic-SVC/resolve/main/bs_roformer.ckpt",
+    "config_name": "bs_karaoke_3stem_giantailab_config.yaml",
+    "checkpoint_name": "bs_karaoke_3stem_giantailab.ckpt"
+  },
+  "MelBand Roformer Small Karaoke (by Gabox & aufr33)": {
+    "SORT": "Karaoke",
+    "model_type": "mel_band_roformer",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/mel_band_roformer/mbr_karaoke_small_gabox_aufr33_config.yaml",
+    "checkpoint_url": "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/karaoke/small_karaoke_gaboxaufr.ckpt",
+    "config_name": "mbr_karaoke_small_gabox_aufr33_config.yaml",
+    "checkpoint_name": "small_karaoke_gaboxaufr.ckpt"
+  },
+  "voc_fv7 (by Gabox)": {
+    "SORT": "Vocals",
+    "model_type": "mel_band_roformer",
+    "config_url": "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/vocals/v7.yaml",
+    "checkpoint_url": "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/vocals/voc_fv7.ckpt",
+    "config_name": "voc_fv7.yaml",
+    "checkpoint_name": "voc_fv7.ckpt"
+  },
+  "Inst Flowers V10 (by Gabox)": {
+    "SORT": "Instrumental",
+    "model_type": "mel_band_roformer",
+    "config_url": "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/instrumental/v10.yaml",
+    "checkpoint_url": "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/main/melbandroformers/instrumental/inst_gaboxFlowersV10.ckpt",
+    "config_name": "inst_gaboxFlowersV10.yaml",
+    "checkpoint_name": "inst_gaboxFlowersV10.ckpt"
+  },
+  "BS-Roformer Drums-Other (by gilliaan)": {
+    "SORT": "Drums",
+    "model_type": "bs_roformer",
+    "config_url": "https://huggingface.co/gilliaan/Stem-Separation-Models/resolve/main/Drums/BandSplitRoformer/gilliaan_bsroformer_drums_v1.yaml",
+    "checkpoint_url": "https://huggingface.co/gilliaan/Stem-Separation-Models/resolve/main/Drums/BandSplitRoformer/gilliaan_bsroformer_drums_v1.ckpt",
+    "config_name": "gilliaan_bsroformer_drums_v1.yaml",
+    "checkpoint_name": "gilliaan_bsroformer_drums_v1.ckpt"
+  },
+  "BS-Roformer Bowed Strings (by gilliaan)": {
+    "SORT": "Other",
+    "model_type": "bs_roformer",
+    "config_url": "https://huggingface.co/gilliaan/Stem-Separation-Models/resolve/main/BowedStrings/BandSplitRoformer/gilliaan_bsroformer_bowedstrings_v1.yaml",
+    "checkpoint_url": "https://huggingface.co/gilliaan/Stem-Separation-Models/resolve/main/BowedStrings/BandSplitRoformer/gilliaan_bsroformer_bowedstrings_v1.ckpt",
+    "config_name": "gilliaan_bsroformer_bowedstrings_v1.yaml",
+    "checkpoint_name": "gilliaan_bsroformer_bowedstrings_v1.ckpt"
+  },
+  "MelBand Roformer Stereoize alpha1, mono to stereo (by gilliaan)": {
+    "SORT": "Other",
+    "model_type": "mel_band_roformer",
+    "config_url": "https://huggingface.co/gilliaan/Stereoize-Models/resolve/main/MelbandRoformer/gilliaan_melroformer_stereoizer_alpha1.yaml",
+    "checkpoint_url": "https://huggingface.co/gilliaan/Stereoize-Models/resolve/main/MelbandRoformer/gilliaan_melroformer_stereoizer_alpha1.ckpt",
+    "config_name": "gilliaan_melroformer_stereoizer_alpha1.yaml",
+    "checkpoint_name": "gilliaan_melroformer_stereoizer_alpha1.ckpt"
+  },
+  "HTDemucs Similarity, phantom center (by wesleyr36)": {
+    "SORT": "Other",
+    "model_type": "htdemucs",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/htdemucs/demucs_mid_side_wesleyr36_config.yaml",
+    "checkpoint_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/htdemucs/demucs_mid_side_wesleyr36.ckpt",
+    "config_name": "demucs_mid_side_wesleyr36_config.yaml",
+    "checkpoint_name": "demucs_mid_side_wesleyr36.ckpt"
+  },
+  "SCNet Huge 4 Stem 1.2 (by aname)": {
+    "SORT": "4 Stems",
+    "model_type": "scnet",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet/scnet_huge_4stem1.2_aname_config.yaml",
+    "checkpoint_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet/scnet_huge_4stem1.2_aname.ckpt",
+    "config_name": "scnet_huge_4stem1.2_aname_config.yaml",
+    "checkpoint_name": "scnet_huge_4stem1.2_aname.ckpt"
+  },
+  "SCNet Masked Small 4 Stem (by ZFTurbo)": {
+    "SORT": "4 Stems",
+    "model_type": "scnet_masked",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet_masked/scnet_masked_small_4stem_zftrubo_config.yaml",
+    "checkpoint_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet_masked/scnet_masked_small_4stem_zftrubo.ckpt",
+    "config_name": "scnet_masked_small_4stem_zftrubo_config.yaml",
+    "checkpoint_name": "scnet_masked_small_4stem_zftrubo.ckpt"
+  },
+  "SCNet Masked Choir SATB EP 11 (by ZFTurbo)": {
+    "SORT": "Vocals",
+    "model_type": "scnet_masked",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet_masked/scnet_masked_choirsep_exp_config.yaml",
+    "checkpoint_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet_masked/scnet_masked_choirsep_exp.ckpt",
+    "config_name": "scnet_masked_choirsep_exp_config.yaml",
+    "checkpoint_name": "scnet_masked_choirsep_exp.ckpt"
+  },
+  "SCNet Masked Choir SATB EP 14 (by ZFTurbo)": {
+    "SORT": "Vocals",
+    "model_type": "scnet_masked",
+    "config_url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/main/scnet_masked/scnet_masked_choirsep_exp_config.yaml",
+    "checkpoint_url": "https://drive.usercontent.google.com/download?id=1G3H-M9PW0RL1SPe9uON1XAftIoyhUiO-&export=download&confirm=t",
+    "config_name": "scnet_masked_choirsep_exp_config.yaml",
+    "checkpoint_name": "model_scnet_masked_ep_14_sdr_6.3693.ckpt"
+  },
+  "BS-Roformer Room Dereverb Mono (by anvuew)": {
+    "SORT": "De-Reverb",
+    "model_type": "bs_roformer",
+    "config_url": "https://huggingface.co/anvuew/dereverb_room/resolve/main/dereverb_room_anvuew.yaml",
+    "checkpoint_url": "https://huggingface.co/anvuew/dereverb_room/resolve/main/dereverb_room_anvuew_sdr_13.7432.ckpt",
+    "config_name": "dereverb_room_anvuew.yaml",
+    "checkpoint_name": "dereverb_room_anvuew_sdr_13.7432.ckpt"
+  },
+  "BS-Roformer Inst FNO (by unwa)": {
+    "SORT": "Instrumental",
+    "model_type": "bs_roformer_fno",
+    "config_url": "https://huggingface.co/pcunwa/BS-Roformer-Inst-FNO/resolve/main/bsrofo_fno.yaml",
+    "checkpoint_url": "https://huggingface.co/pcunwa/BS-Roformer-Inst-FNO/resolve/main/bs_roformer_fno.ckpt",
+    "config_name": "bsrofo_fno.yaml",
+    "checkpoint_name": "bs_roformer_fno.ckpt"
   }
 }
